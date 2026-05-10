@@ -1,4 +1,4 @@
-module awesomeProject2
+module github.com/maestro-milagro/Bubble-tea
 
 go 1.26.2
 

@@ -1,9 +1,10 @@
 package collector
 
 import (
-	"awesomeProject2/internal/models"
 	"context"
 	"time"
+
+	"github.com/maestro-milagro/Bubble-tea/internal/models"
 
 	"github.com/shirou/gopsutil/cpu"
 	"github.com/shirou/gopsutil/docker"

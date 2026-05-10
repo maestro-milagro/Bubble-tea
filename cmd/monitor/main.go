@@ -1,8 +1,8 @@
 package main
 
 import (
-	"awesomeProject2/internal/ui"
 	"fmt"
+	"github.com/maestro-milagro/Bubble-tea/internal/ui"
 	"os"
 	"strings"
 	"time"

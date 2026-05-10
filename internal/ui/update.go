@@ -1,7 +1,7 @@
 package ui
 
 import (
-	"awesomeProject2/internal/models"
+	"github.com/maestro-milagro/Bubble-tea/internal/models"
 	"time"
 
 	tea "charm.land/bubbletea/v2"
